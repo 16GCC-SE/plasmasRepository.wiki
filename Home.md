@@ -18,7 +18,7 @@ Welcome to the firstRepository wiki!
         * GitHub地址：https://github.com/LinsenLiang
 
      4) * 成员姓名：张劲
-        * 照片：![](https://github.com/Trojanpa/test/blob/master/image/zhangJin.jpg)
+        * 照片：![](https://github.com/Trojanpa/test/blob/master/image/ZhangJin.jpg)
         * GitHub地址：https://github.com/pbygakki
 
      5) * 成员姓名：王勇泰
