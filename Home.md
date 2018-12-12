@@ -11,18 +11,15 @@ Welcome to the firstRepository wiki!
         * GitHub地址：https://github.com/Trojanpa
 
      2) * 成员姓名：曾宇轩
-        * ![](https://github.com/Trojanpa/test/blob/master/image/yuxuan.jpg)
         * GitHub地址：https://github.com/yuxuan111
 
      3) * 成员姓名：梁林森
         * GitHub地址：https://github.com/LinsenLiang
 
      4) * 成员姓名：张劲
-        * ![](https://github.com/Trojanpa/test/blob/master/image/zhangJin.jpg)
         * GitHub地址：https://github.com/pbygakki
 
      5) * 成员姓名：王勇泰
-        * ![](https://github.com/Trojanpa/test/blob/master/image/yongTai.PNG)
         * GitHub地址：https://github.com/WangYongTai
      6) * 成员姓名：邹锦华
         * GitHub地址：https://github.com/z474871855
